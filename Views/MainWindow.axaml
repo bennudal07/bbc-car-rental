@@ -1,0 +1,11 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:AracKiralama.ViewModels"
+        x:Class="AracKiralama.Views.MainWindow"
+        x:DataType="vm:MainViewModel"
+        Title="BBC Araç Kiralama Yönetim Sistemi"
+        Width="1100" Height="700"
+        MinWidth="900" MinHeight="600"
+        WindowStartupLocation="CenterScreen">
+  <ContentControl Content="{Binding CurrentView}" />
+</Window>
